@@ -1,3 +1,7 @@
+* {
+    box-sizing: border-box;
+}
+
 body {
     margin: 0;
     font-family: 'Roboto';
@@ -195,4 +199,59 @@ img {
     border: none;
     border-radius: 25px;
     cursor: pointer;
+}
+
+@media (max-width: 680px) {
+    body {
+        font-size: 14px;
+    }
+
+    .section-main,
+    .second-section,
+    .third-section,
+    .footer {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .section-main-title {
+        font-size: 36px;
+        text-align: center;
+    }
+
+    .section-main-subtitle {
+        text-align: center;
+    }
+
+    .second-section {
+        flex-direction: column;
+    }
+
+    .second-section-info {
+        min-width: 0;
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .third-section-books {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    img,
+    .book-img {
+        max-width: 100%;
+        width: auto;
+        height: auto;
+    }
+
+    .footer-text {
+        width: 100%;
+    }
+
+    .form-input {
+        width: 100%;
+        max-width: 400px;
+        box-sizing: border-box;
+    }
 }
